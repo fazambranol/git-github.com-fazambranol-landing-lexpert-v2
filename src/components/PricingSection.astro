@@ -4,54 +4,49 @@ import PricingCard from './PricingCard.astro';
 
 <section class="pricing" id="planes">
 	<div class="pricing-header">
-		<h2>Planes</h2>
+		<h2>Nuestros Planes</h2>
 		<p>Elige el plan que mejor se adapte a tus necesidades</p>
 	</div>
 	<div class="pricing-grid">
 		<PricingCard
-			plan="Gratis"
+			plan="¡Pruébanos!"
 			price="Gratis"
+			popular={true}
 			features={[
-				"Acceso básico a resoluciones",
-				"Búsqueda simple",
+				"Versión beta",
+				"Acceso ilimitado",
 				"1 usuario",
-				"Soporte por email"
 			]}
+			href="/inscripcion?plan=¡Pruébanos!"
 		/>
 		<PricingCard
 			plan="Básico"
-			price="29"
+			price="Pronto..."
+			popular={false}
 			features={[
-				"Acceso completo a resoluciones",
-				"Búsqueda avanzada",
-				"3 usuarios",
-				"Soporte prioritario",
-				"Exportación PDF"
+				"Todos los Chats",
+				"Límite mensual",
+				"1 usuario",
 			]}
 		/>
 		<PricingCard
 			plan="Profesional"
-			price="99"
-			popular={true}
+			price="Pronto..."
+			popular={false}
 			features={[
-				"Todo lo del plan Básico",
-				"Análisis predictivo",
-				"10 usuarios",
-				"Soporte 24/7",
-				"API access",
-				"Reportes personalizados"
+				"Todos los Chats",
+				"Acceso ilimitado",
+				"1 usuario",
 			]}
 		/>
 		<PricingCard
 			plan="Empresas"
-			price="299"
+			price="Pronto..."
+			popular={false}	
 			features={[
-				"Todo lo del plan Profesional",
-				"Usuarios ilimitados",
-				"Integración personalizada",
-				"Account Manager dedicado",
-				"SLA garantizado",
-				"Hosting privado"
+				"Todos los Chats",
+				"Acceso ilimitado",
+				"100+ usuarios",
 			]}
 		/>
 	</div>
